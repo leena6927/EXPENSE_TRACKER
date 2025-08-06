@@ -1,0 +1,79 @@
+[
+    {
+        "amount": 550.0,
+        "category": "Shopping",
+        "note": "laptop cover",
+        "date": "2025-08-05",
+        "time": "16:02:07"
+    },
+    {
+        "amount": 45000.0,
+        "category": "Shopping",
+        "note": "laptop",
+        "date": "2025-08-05",
+        "time": "16:02:52"
+    },
+    {
+        "amount": 1500.0,
+        "category": "Bills",
+        "note": "light bill",
+        "date": "2025-08-05",
+        "time": "16:03:54"
+    },
+    {
+        "amount": 500.0,
+        "category": "Bills",
+        "note": "wi fi",
+        "date": "2025-08-05",
+        "time": "21:54:30"
+    },
+    {
+        "amount": 150.0,
+        "category": "Food",
+        "note": "Biryani",
+        "date": "2025-08-05",
+        "time": "21:55:08"
+    },
+    {
+        "amount": 90.0,
+        "category": "Food",
+        "note": "burger",
+        "date": "2025-08-05",
+        "time": "21:55:32"
+    },
+    {
+        "amount": 5000.0,
+        "category": "Travel",
+        "note": "lonavala",
+        "date": "2025-08-05",
+        "time": "21:55:50"
+    },
+    {
+        "amount": 25000.0,
+        "category": "Travel",
+        "note": "delhi",
+        "date": "2025-08-05",
+        "time": "21:57:52"
+    },
+    {
+        "amount": 30000.0,
+        "category": "Travel",
+        "note": "US",
+        "date": "2025-08-05",
+        "time": "21:58:28"
+    },
+    {
+        "amount": 30.0,
+        "category": "Food",
+        "note": "drink",
+        "date": "2025-08-05",
+        "time": "21:59:16"
+    },
+    {
+        "amount": 100.0,
+        "category": "Food",
+        "note": "chips",
+        "date": "2025-08-05",
+        "time": "21:59:46"
+    }
+]
